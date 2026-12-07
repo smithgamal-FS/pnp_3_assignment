@@ -32,4 +32,4 @@ Docs: [JWT Docs](https://www.jwt.io/introduction#what-is-json-web-token)
 
 Repo: https://github.com/smithgamal-FS/pnp_3_assignment
 Client: http://localhost:5173/
-Server: http://localhost:3001/
+Server: http://localhost:3001/spotify/v1

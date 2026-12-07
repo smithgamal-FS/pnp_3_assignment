@@ -1,2 +1,1 @@
-// ---------- JWT AUTH -------------->
-// middleware for JWT verification
+// Start over with middleware for authentication based off the callback function.
