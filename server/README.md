@@ -16,3 +16,5 @@ npm run dev
 - Dot ENV 18.0.10
 - Nodemon 3.1.14
 - Path 0.12.7
+- Express Session 1.19.0
+- Cookie Parser 1.4.7

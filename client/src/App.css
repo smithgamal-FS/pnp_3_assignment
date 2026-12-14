@@ -1,6 +1,8 @@
 /* ---------- APP CSS ----------- */
 @import "tailwindcss";
 
+/* Check all properties and work in Tailwind */
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -59,6 +61,19 @@
   }
 }
 
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 0;
+
+  @media (max-width: 1024px) {
+    padding: 24px 0;
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
 #center {
   display: flex;
   flex-direction: column;
@@ -107,6 +122,7 @@
   }
 }
 
+/*  Change and replicate the action/styling of the buttons here | split view to see copy over to header | rename this id to toolbar */
 #next-steps ul {
   list-style: none;
   padding: 0;
@@ -156,7 +172,7 @@
   }
 }
 
-#spacer {
+#footer {
   height: 88px;
   border-top: 1px solid var(--border);
   @media (max-width: 1024px) {
@@ -164,6 +180,7 @@
   }
 }
 
+/* I believe these are the little shapes inbetween the sections on the border of the center */
 .ticks {
   position: relative;
   width: 100%;

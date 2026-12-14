@@ -31,5 +31,5 @@ Docs: [Mongoose Docs](https://mongoosejs.com/docs/)
 Docs: [JWT Docs](https://www.jwt.io/introduction#what-is-json-web-token)
 
 Repo: https://github.com/smithgamal-FS/pnp_3_assignment
-Client: http://localhost:5173/
-Server: http://localhost:3001/spotify/v1
+Client: http://127.0.0.1:5173/
+Server: http://127.0.0.1:3001/spotify/v1

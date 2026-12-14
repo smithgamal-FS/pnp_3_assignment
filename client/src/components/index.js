@@ -1,0 +1,9 @@
+// -------------- COMPONENTS INDEX ------------ >
+export {default as Header} from './Header.jsx'
+export {default as Footer} from './Footer.jsx'
+export {default as IconPreview} from './IconPreview.jsx'
+export {default as Card} from './Card.jsx'
+export {default as Form} from './Form.jsx'
+export {default as SearchBar} from './SearchBar.jsx'
+export {default as ToolBar} from './ToolBar.jsx'
+export {default as Landing} from './Landing.jsx'

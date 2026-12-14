@@ -12,3 +12,5 @@ npm run dev
 - Cors 2.8.6
 - Dot ENV 18.0.10
 - React 19.3.1
+- React-Router 8.5.3
+- Axios 1.22.0
